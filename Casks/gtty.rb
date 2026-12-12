@@ -4,8 +4,8 @@
 # Written by gtty's release workflow from packaging/homebrew/gtty.rb.in in
 # tesselix/gtty; change it there, not here.
 cask "gtty" do
-  version "1.18.0"
-  sha256 "bb19765a1135e808c50ebb210c3fd93ae506659d500274498bd501b9baa13746"
+  version "1.18.1"
+  sha256 "1654e8fb3cc0b43048fcedda24a3fe8139cd2450f32b4e23f56cacf8436b722d"
 
   url "https://github.com/tesselix/gtty/releases/download/v#{version}/gtty-#{version}-macos.dmg"
   name "gtty"
